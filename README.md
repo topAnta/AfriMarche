@@ -1,9 +1,9 @@
 #  AfriMarché
 
 > Projet mobile — INF1083 · Collège Boréal
-> 🆔 `300157184`
 
-## 📝 Résumé
+
+##  Résumé
 
 **AfriMarché** est une application mobile (Android / iOS) de commerce en ligne qui vend uniquement des **produits 100 % africains** :
 épicerie (café d'Éthiopie, bissap du Sénégal, rooibos d'Afrique du Sud…), beauté (karité du Burkina Faso, huile d'argan du Maroc…),
@@ -117,7 +117,7 @@ export async function chargerTaux() {
 - L'application utilise la **dernière réponse enregistrée** (cache dans `ApplicationSettings`), sinon le catalogue local `services/catalogue-local.js`.
 - Le menu **Profil → API utilisées** montre l'état de chaque API et l'heure des taux.
 
-## 🧩 Patron (template)
+##  Patron (template)
 
 | Template | Description |
 |---|---|
@@ -129,7 +129,7 @@ Création du projet :
 ns create AfriMarche --template @nativescript/template-tab-navigation
 ```
 
-## 💻 Langages
+##  Langages
 
 | Partie | Langage | Fichiers |
 |---|---|---|
@@ -137,7 +137,7 @@ ns create AfriMarche --template @nativescript/template-tab-navigation
 | Logique | **JavaScript** (ES2020, modules `import` / `export`) | `*.js` |
 | Style | CSS | `app.css` |
 
-## 🔌 Plugins
+##  Plugins
 
 | Plugin | Utilisation dans l'app |
 |---|---|
@@ -158,7 +158,7 @@ Modules du cœur utilisés : `fetch` (appels aux API), `ActivityIndicator` (char
 `Repeater` + `WrapLayout` (grille de produits), `FormattedString`, `Dialogs`, la navigation avec `Frame`,
 et un composant XML réutilisable (`components/kente.xml`) pour la bande kente.
 
-## 🗂️ Structure
+## Structure
 
 ```
 AfriMarche/
